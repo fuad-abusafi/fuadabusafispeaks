@@ -4,6 +4,7 @@ import Services from "@/components/Services";
 import Watch from "@/components/Watch";
 import Endurance from "@/components/Endurance";
 import Hosted from "@/components/Hosted";
+import Voices from "@/components/Voices";
 import Media from "@/components/Media";
 import Topics from "@/components/Topics";
 import Story from "@/components/Story";
@@ -21,6 +22,7 @@ export default function Page() {
         <Hero />
         <Services />
         <Hosted />
+        <Voices />
         <Watch />
         <Endurance />
         <Media />

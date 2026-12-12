@@ -46,7 +46,7 @@ export default function Story() {
               area and division rounds of the 2025–2026 season, rebuilt between every contest, with
               the recordings on this page for anyone to compare. It is what I brought to
               New Horizons Toastmasters Club in Amman as Vice President Public Relations and then as
-              President, and to District 105 as Assistant Director for Club Growth. And it is why,
+              President for 2026–2027, and to District 105 as Assistant Director for Club Growth. And it is why,
               in May 2026, I was standing on a stage in Abu Dhabi, representing Division A at the
               District 105 conference, Connecting Minds.
             </p>

@@ -229,8 +229,8 @@ export const LEDGER = [
   {
     head: "Leadership",
     items: [
-      { t: "President, New Horizons Toastmasters Club", m: "Area 4, Division A, Amman" },
-      { t: "Vice President Public Relations", m: "New Horizons Toastmasters Club" },
+      { t: "President, New Horizons Toastmasters Club", m: "2026–2027, Area 4, Division A, Amman" },
+      { t: "Vice President Public Relations", m: "New Horizons Toastmasters Club, 2025–2026" },
       { t: "Assistant Director for Club Growth", m: "District 105" }
     ]
   },
@@ -377,4 +377,22 @@ export const FILTERS = [
   { key: "toastmasters", label: "Toastmasters" },
   { key: "endurance", label: "Endurance and RUM" },
   { key: "portraits", label: "Portraits" }
+];
+
+/* ---------- TESTIMONIALS --------------------------------------------------
+   Words people said on camera, transcribed from the RUM 13 footage.
+   `ar` is the original Arabic when the quote was spoken in Arabic.
+-------------------------------------------------------------------------- */
+export const TESTIMONIALS = [
+  {
+    quote: "Fuad is the one who motivated me, and the one who encouraged me to come and take part.",
+    ar: "أنت اللي حفزتني، وأنت اللي شجعتني أني آجي أشارك",
+    name: "Sanaa Badarneh",
+    role: "Three-time HYROX World Championships competitor. Ran the 10 km at the 13th RUM International Marathon"
+  },
+  {
+    quote: "Thank you, Fuad, for being always supportive.",
+    name: "Coach Fahad Al-Abri",
+    role: "Omani runner and ambassador of the 13th RUM International Marathon, interviewed by Fuad at the finish"
+  }
 ];
