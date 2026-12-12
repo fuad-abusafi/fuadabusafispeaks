@@ -3,6 +3,8 @@ import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Watch from "@/components/Watch";
 import Endurance from "@/components/Endurance";
+import Hosted from "@/components/Hosted";
+import Media from "@/components/Media";
 import Topics from "@/components/Topics";
 import Story from "@/components/Story";
 import { Ledger, Events, Quotes } from "@/components/Record";
@@ -18,8 +20,10 @@ export default function Page() {
       <main id="main">
         <Hero />
         <Services />
+        <Hosted />
         <Watch />
         <Endurance />
+        <Media />
         <Topics />
         <Story />
         <Ledger />

@@ -1,4 +1,4 @@
-import { ENDURANCE, RUM } from "@/content/site";
+import { ENDURANCE, RUM, RESULTS, SOCIAL } from "@/content/site";
 
 const pic = (name, w, h, alt, sizes, eager) => (
   <img
@@ -13,9 +13,52 @@ export default function Endurance() {
     <section className="sec sec--ink" id="endurance">
       <div className="wrap">
         <p className="eyebrow eyebrow--light">Endurance athlete</p>
-        <h2 className="h2 h2--light">The voice of the RUM Marathon<i className="stop" aria-hidden="true" /></h2>
+        <h2 className="h2 h2--light">I race<i className="stop" aria-hidden="true" /></h2>
         <p className="sec__lede sec__lede--light">
-          I run, and I host the race. For three editions I have been the MC of the RUM
+          Fourteen-plus races across Jordan, Spain, Saudi Arabia and Egypt since 2024, on road
+          and trail. When I talk about pressure and limits on stage, this is where it comes from.
+        </p>
+      </div>
+
+      <div className="wrap ath">
+        <figure className="ath__win">
+          {pic("rum-2025-win", 1920, 1080,
+            "Fuad Abu Safi with his arms wide under the race clock after winning the 12th RUM International Marathon",
+            "(max-width: 900px) 100vw, 58vw")}
+          <figcaption>Winning the 12th RUM International Marathon, Wadi Rum, 2025. Still from the finish-line video.</figcaption>
+        </figure>
+        <div className="ath__res">
+          <table className="res">
+            <caption className="sr">Selected race results</caption>
+            <thead><tr><th scope="col">Race</th><th scope="col">Time</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+              {RESULTS.map(r => (
+                <tr key={r.race}>
+                  <th scope="row">{r.race}<span>{r.year} · {r.dist}</span></th>
+                  <td>{r.time}</td>
+                  <td>{r.place}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="ath__links">
+            {SOCIAL.strava && <a href={SOCIAL.strava} target="_blank" rel="noopener">Training on Strava</a>}
+            {SOCIAL.itra && <a href={SOCIAL.itra} target="_blank" rel="noopener">ITRA runner profile</a>}
+          </p>
+        </div>
+        <div className="ath__strip">
+          {pic("race-valencia-finisher", 1050, 1400, "Fuad Abu Safi with his medal at the Valencia Marathon finish", "(max-width: 900px) 50vw, 24vw")}
+          {pic("race-alula-podium", 1600, 1066, "Fuad Abu Safi on the podium in third place at the AlUla Ultra Trail", "(max-width: 900px) 50vw, 24vw")}
+          {pic("race-pyramids", 900, 1200, "Fuad Abu Safi racing past the Giza pyramids", "(max-width: 900px) 50vw, 24vw")}
+          {pic("race-rum-desert", 2400, 1000, "Fuad Abu Safi running across the Wadi Rum desert", "(max-width: 900px) 50vw, 24vw")}
+        </div>
+      </div>
+
+      <div className="wrap run__intro">
+        <p className="eyebrow eyebrow--light">Race MC</p>
+        <h2 className="h2 h2--light">Then I host the race<i className="stop" aria-hidden="true" /></h2>
+        <p className="sec__lede sec__lede--light">
+          For three editions I have been the MC of the RUM
           International Marathon in Wadi Rum: the night start under head torches, the race
           village, the finish line and the awards. Runners hear a voice that has done the
           distance too.

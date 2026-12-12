@@ -4,8 +4,8 @@ import Mark from "@/components/Mark";
 import { SOCIAL } from "@/content/site";
 
 const LINKS = [
-  ["#work", "What I do"], ["#watch", "Watch"], ["#endurance", "Endurance"],
-  ["#topics", "Talks"], ["#gallery", "Gallery"]
+  ["#work", "What I do"], ["#hosted", "Events"], ["#watch", "Watch"],
+  ["#endurance", "Endurance"], ["#media", "Media"], ["#topics", "Talks"]
 ];
 
 export default function Nav() {

@@ -104,7 +104,8 @@ export const SOCIAL = {
   instagramHandle: "@fuadabusafispeaks",
   youtube: YOUTUBE_CHANNEL,
   linkedin: "",   // optional — paste your LinkedIn profile URL
-  strava: ""      // optional
+  strava: "https://strava.app.link/bFOKg5Hqg2b",
+  itra: "https://itra.run/RunnerSpace/abusafi.fuad.6164941"
 };
 
 
@@ -115,9 +116,9 @@ export const SOCIAL = {
 
 export const CREDS = [
   { value: "RUM Marathon MC", label: "11th, 12th and 13th editions of the RUM International Marathon, Wadi Rum" },
-  { value: "First place", label: "Area 4 International Speech Contest, District 105" },
-  { value: "President", label: "New Horizons Toastmasters Club, Amman" },
-  { value: "50 km ultra", label: "Ultramarathon finisher. English and Arabic on the mic" }
+  { value: "Race winner", label: "1st overall, 12th RUM International Marathon, 2025" },
+  { value: "2:50:57", label: "Sub-three-hour debut, Valencia Marathon 2025" },
+  { value: "First place", label: "Area 4 International Speech Contest, District 105" }
 ];
 
 export const SERVICES = [
@@ -218,6 +219,7 @@ export const LEDGER = [
     head: "Contest record",
     items: [
       { t: "First place, Area 4 International Speech Contest", m: "District 105, 2025–2026" },
+      { t: "Second place, Area 4 Evaluation Contest", m: "District 105, 2025" },
       { t: "Third place, Division A International Speech Contest", m: "Jordan and Palestine, 2025–2026" },
       { t: "Second place, Division A Table Topics Contest", m: "Jordan and Palestine, 2025–2026" },
       { t: "Represented Division A at DTAC 2026", m: "District 105 Annual Conference, Abu Dhabi. Theme: Connecting Minds" },
@@ -236,11 +238,13 @@ export const LEDGER = [
     head: "Workshops and work",
     items: [
       { t: "The Power of Voice: Mastering Table Topics", m: "Workshop delivered online for Damascus Toastmasters Club" },
-      { t: "Leadership and mentorship workshops", m: "New Horizons Toastmasters Club" },
+      { t: "The Art of Mentorship", m: "Educational session, New Horizons Toastmasters Club" },
+      { t: "Panel speaker, Future Pathway", m: "Jordan Youth Innovation Forum with GAME" },
       { t: "Senior Performance Engineer", m: "QPros, Amman" },
       { t: "Co-founder, Dalil 180", m: "Tourism and hospitality" },
       { t: "MC, RUM International Marathon", m: "11th, 12th and 13th editions, Wadi Rum" },
-      { t: "Marathon finisher, including Valencia, and a 50 km ultra", m: "Endurance running" },
+      { t: "1st overall, 12th RUM International Marathon", m: "2025" },
+      { t: "Valencia Marathon in 2:50:57, and a 50 km ultra", m: "Endurance running, 14+ races in four countries" },
       { t: "Dead2Red relay, Dead Sea to Aqaba", m: "Generations For Peace, 2026" }
     ]
   }
@@ -249,11 +253,16 @@ export const LEDGER = [
 export const EVENT_TYPES = [
   "Conferences", "Corporate events", "Award ceremonies", "Panel discussions",
   "Workshops and training days", "University and student events", "Marathons, ultras and sports events",
-  "Community and networking nights", "Formal ceremonies", "Online and hybrid events",
+  "Community and networking nights", "Formal ceremonies", "Galas and product launches", "Online and hybrid events",
   "Podcasts and interviews", "Media appearances"
 ];
 
 export const GALLERY = [
+  { img: "rum-2025-win",      w: 1920, h: 1080, tags: ["endurance"],               alt: "Fuad Abu Safi arms wide under the race clock after winning the 12th RUM International Marathon" },
+  { img: "race-valencia-finisher", w: 1050, h: 1400, tags: ["endurance"],          alt: "Fuad Abu Safi with his medal at the Valencia Marathon finish" },
+  { img: "race-alula-podium", w: 1600, h: 1066, tags: ["endurance"],               alt: "Fuad Abu Safi on the third step of the podium at the AlUla Ultra Trail" },
+  { img: "race-pyramids",     w: 900,  h: 1200, tags: ["endurance"],               alt: "Fuad Abu Safi racing past the Giza pyramids at the Marakez Pyramids Half Marathon" },
+  { img: "race-rum-desert",   w: 2400, h: 1000, tags: ["endurance"],               alt: "Fuad Abu Safi running across the Wadi Rum desert with camels behind" },
   { img: "rum-mc-keffiyeh",   w: 3504, h: 1682, tags: ["events", "endurance"],     alt: "Fuad Abu Safi smiling into the microphone while hosting the RUM International Marathon in Wadi Rum" },
   { img: "rum-mc-yellow",     w: 4000, h: 4680, tags: ["events", "endurance"],     alt: "Fuad Abu Safi briefing runners through a microphone at the RUM International Marathon" },
   { img: "rum-fist",          w: 3504, h: 1682, tags: ["events", "endurance"],     alt: "Fuad Abu Safi celebrating with runners in the RUM International Marathon race village" },
@@ -294,9 +303,71 @@ export const RUM = {
 
 export const ENDURANCE = [
   { value: "RUM 11–13", label: "MC of the RUM International Marathon in Wadi Rum, three editions running" },
-  { value: "50 km", label: "Ultramarathon finisher, the race I was told I was not ready for" },
-  { value: "Valencia", label: "Marathon finisher. The race behind the speech Say It Wisely" },
-  { value: "Dead2Red", label: "Relay from the Dead Sea to Aqaba, 2026" }
+  { value: "500–1,000", label: "Runners and spectators per edition, from around 20 countries" },
+  { value: "AR · EN", label: "Live interviews with elite runners, first-timers and organisers, in both languages" },
+  { value: "Dead2Red", label: "Relay from the Dead Sea to Aqaba, 2026, as a runner" }
+];
+
+/* ---------- EVENTS HOSTED -------------------------------------------------
+   Every event Fuad has hosted as MC. Add a block per event; `img` is any
+   filename from public/images. The first one is shown large.
+-------------------------------------------------------------------------- */
+export const HOSTED = [
+  {
+    name: "RUM International Marathon",
+    role: "Master of Ceremonies",
+    when: "11th, 12th and 13th editions, 2024–2026",
+    where: "Wadi Rum, Jordan",
+    body: "Two days of race programme for 500 to 1,000 runners and spectators from about 20 countries: the night start, race announcements, live bilingual interviews at the finish, sponsor recognition and the awards ceremony, all to time.",
+    img: "rum-mc-yellow", w: 4000, h: 4680,
+    alt: "Fuad Abu Safi briefing runners through a microphone at the RUM International Marathon"
+  },
+  {
+    name: "Jordan EcoTrail Race",
+    role: "Event host",
+    when: "2025 and 2026 editions",
+    where: "Amman, Jordan",
+    body: "Stage host for a trail race held under the patronage of Princess Sumaya bint El Hassan: race briefings, live updates, finish-line celebrations and protocol for a royal guest. I have raced it too.",
+    img: "race-ecotrail", w: 1600, h: 1066,
+    alt: "Fuad Abu Safi crossing the finish of the Jordan EcoTrail Race"
+  }
+];
+
+/* ---------- RACE RESULTS ------------------------------------------------- */
+export const RESULTS = [
+  { race: "12th RUM International Marathon", year: "2025", dist: "21.1 km", time: "1:33:08", place: "1st overall" },
+  { race: "Valencia Marathon", year: "2025", dist: "42.2 km", time: "2:50:57", place: "First marathon, sub-3" },
+  { race: "AlUla Ultra Trail, Elephant Rock", year: "2025", dist: "23 km", time: "1:47:36", place: "3rd overall" },
+  { race: "Petra Desert Half Marathon", year: "2025", dist: "25 km trail", time: "2:03:19", place: "4th overall" },
+  { race: "Ayla Red Sea Half Marathon", year: "2024", dist: "21.1 km", time: "1:19:15", place: "Personal best" },
+  { race: "Marakez Pyramids Half Marathon, Egypt", year: "2024", dist: "21.1 km", time: "1:21:27", place: "4th in age group" }
+];
+
+/* ---------- MEDIA, PODCASTS AND PANELS ----------------------------------- */
+export const MEDIA = [
+  {
+    kind: "Podcast",
+    title: "From Jordan's Roads to Valencia's Finish Line",
+    outlet: "Sunday Runday The Podcast, episode 34",
+    note: "Endurance running, mental resilience and what it took to break three hours in a first marathon.",
+    youtube: "njXav47uhRw",
+    links: [["Listen on Spotify", "https://open.spotify.com/episode/3gk6ShP32Rd9Ybn0VfkmSO"],
+            ["Watch on YouTube", "https://youtu.be/njXav47uhRw"]]
+  },
+  {
+    kind: "Panel",
+    title: "Future Pathway",
+    outlet: "Jordan Youth Innovation Forum (JYIF), with GAME",
+    note: "Panel speaker for young entrepreneurs on market validation and data-driven decisions, representing Daleel 180. The message: don't be emotional about your idea. Listen to the market and face reality as it is.",
+    links: []
+  },
+  {
+    kind: "Article",
+    title: "First Marathon, Sub-3, and a Message",
+    outlet: "Substack",
+    note: "The story of the Valencia debut, written for the running community.",
+    links: [["Read on Substack", "https://open.substack.com/pub/fuadabusafi/p/first-marathon-sub-3-and-a-message"]]
+  }
 ];
 
 export const FILTERS = [
