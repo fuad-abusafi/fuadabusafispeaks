@@ -39,7 +39,7 @@ export const VIDEOS = [
     title: "Say It Wisely",
     round: "District 105 Annual Conference, Abu Dhabi",
     year: "2026",
-    note: "The International Speech Contest, delivered on the district stage in Abu Dhabi.",
+    note: "Representing Division A at DTAC 2026, the District 105 Annual Conference, themed Connecting Minds.",
     why: "The biggest room I have spoken in, and the speech I would want an organiser to judge me on.",
     published: "2026-05-10",
     poster: "contest-dtac"
@@ -143,7 +143,7 @@ export const SERVICES = [
     id: "speaker",
     name: "Speaker",
     lede: "Contest-tested material, built to survive a real audience.",
-    body: "My speeches are written the way contest speeches are written: one message, earned through a story, rehearsed until the timing is exact. I have taken the same speech through area, division and district rounds, rebuilding it between each one. That is the discipline that arrives at a conference keynote or a university hall.",
+    body: "My speeches are written the way contest speeches are written: one message, earned through a story, rehearsed until the timing is exact. I have taken the same speech through the area and division rounds and on to the district stage, rebuilding it between each one. That is the discipline that arrives at a conference keynote or a university hall.",
     forWho: "Conferences, corporate away-days, universities, professional associations, youth events",
     img: "speaking-gesture", w: 3227, h: 2572,
     alt: "Fuad Abu Safi speaking on stage with an open-handed gesture toward the audience"
@@ -171,7 +171,7 @@ export const TOPICS = [
   {
     title: "Say It Wisely",
     sub: "A marathon that did not go to plan, and the cost of pushing through",
-    body: "Valencia. Months of training. And a body that had already decided otherwise. This is a story about the gap between determination and judgement, and how expensive it is to confuse the two — at kilometre thirty, and in every meeting where nobody wants to be the person who says stop. I took it to the district stage in Abu Dhabi.",
+    body: "Valencia. Months of training. And a body that had already decided otherwise. This is a story about the gap between determination and judgement, and how expensive it is to confuse the two — at kilometre thirty, and in every meeting where nobody wants to be the person who says stop. I took it to the district stage in Abu Dhabi, representing Division A.",
     forWho: "Conferences, corporate events, endurance and sports audiences",
     length: "20–40 minutes",
     video: "GrXt__GKwwI"
@@ -217,10 +217,10 @@ export const LEDGER = [
   {
     head: "Contest record",
     items: [
-      { t: "First place, Area 4 International Speech Contest", m: "District 105" },
-      { t: "Third place, Division A International Speech Contest", m: "Jordan and Palestine" },
-      { t: "International Speech Contest, District 105 Annual Conference", m: "Abu Dhabi, 2026" },
-      { t: "Table Topics Contest, English", m: "District 105 Annual Conference, Abu Dhabi, 2026" },
+      { t: "First place, Area 4 International Speech Contest", m: "District 105, 2025–2026" },
+      { t: "Third place, Division A International Speech Contest", m: "Jordan and Palestine, 2025–2026" },
+      { t: "Second place, Division A Table Topics Contest", m: "Jordan and Palestine, 2025–2026" },
+      { t: "Represented Division A at DTAC 2026", m: "District 105 Annual Conference, Abu Dhabi. Theme: Connecting Minds" },
       { t: "Triple Crown Award", m: "Toastmasters International" }
     ]
   },

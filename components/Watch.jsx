@@ -48,7 +48,8 @@ export default function Watch() {
         <h2 className="h2 h2--light">Watch Fuad in action</h2>
         <p className="sec__lede sec__lede--light">
           Don&apos;t take the writing&apos;s word for it. Below is one contest speech on the district
-          stage in Abu Dhabi, and a second speech taken through three rounds of the 2026 season —
+          stage in Abu Dhabi, representing Division A, and a second speech taken through the area and
+          division rounds of the 2025–2026 season —
           the same eight minutes, rebuilt between each contest.
         </p>
 
