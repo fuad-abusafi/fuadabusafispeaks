@@ -15,8 +15,11 @@
 
 /* ---------- 1. SITE ------------------------------------------------------ */
 export const SITE = {
-  url: "https://fuadabusafispeaks.com",      // change if you use another domain
-  email: "hello@fuadabusafispeaks.com",      // <-- REPLACE with your real address
+  url: "https://www.fuadspeaks.com",
+  email: "fuadspeaks1@gmail.com",
+  phone: "+962 79 907 6684",
+  phoneHref: "tel:+962799076684",
+  whatsapp: "https://wa.me/962799076684",
   location: "Amman, Jordan",
   // Leave formEndpoint as "" and the booking form opens the visitor's email app
   // with every field filled in. For emailed submissions, create a free form at
@@ -111,10 +114,10 @@ export const SOCIAL = {
    ========================================================================== */
 
 export const CREDS = [
+  { value: "RUM Marathon MC", label: "11th, 12th and 13th editions of the RUM International Marathon, Wadi Rum" },
   { value: "First place", label: "Area 4 International Speech Contest, District 105" },
-  { value: "Division and district", label: "International Speech Contest, through to Abu Dhabi" },
   { value: "President", label: "New Horizons Toastmasters Club, Amman" },
-  { value: "English and Arabic", label: "Hosting and facilitating in both" }
+  { value: "50 km ultra", label: "Ultramarathon finisher. English and Arabic on the mic" }
 ];
 
 export const SERVICES = [
@@ -124,8 +127,8 @@ export const SERVICES = [
     lede: "Someone has to own the room between the sessions. That is the job.",
     body: "I run conferences, corporate events, award ceremonies and community nights. Opening the room. Introducing speakers properly. Covering the gap when the AV fails. Reading whether the audience needs energy or needs to breathe, and bringing the agenda back on time without anyone feeling rushed.",
     forWho: "Conferences, corporate events, award ceremonies, sports and community events",
-    img: "stage-walk", w: 4032, h: 3024,
-    alt: "Fuad Abu Safi walking the stage mid-sentence while hosting an event"
+    img: "rum-mc-stage", w: 3504, h: 1682,
+    alt: "Fuad Abu Safi hosting the RUM International Marathon in Wadi Rum, microphone in hand among sponsor flags"
   },
   {
     id: "facilitator",
@@ -174,6 +177,20 @@ export const TOPICS = [
     video: "GrXt__GKwwI"
   },
   {
+    title: "The Unfinished Finish Line",
+    sub: "How a 50 km ultramarathon I was told I could not finish taught me to say yes",
+    body: "I signed up for a 50 km ultramarathon before I was ready, and a friend who had run 100 km twice told me exactly that. I started running at 13, in a school race nobody trained me for, and a coach who saw something in me before I did. This is the story of that race and of the people who believe in you early: what it costs to say yes to a challenge, and what you find at the line.",
+    forWho: "Sports and running events, schools and universities, youth and community audiences",
+    length: "15–30 minutes"
+  },
+  {
+    title: "From Listener to Motivator",
+    sub: "What happens when the words that saved you become the words you say",
+    body: "In 2020 I was going through a hard time, and I got through it by listening to other people speak. Somewhere along the way I stopped only listening. This talk is about the power of words to make people believe in a goal, and the step from being moved by a speaker to being the one at the front of the room.",
+    forWho: "Conferences, universities, Toastmasters and communication programmes",
+    length: "15–30 minutes"
+  },
+  {
     title: "The Breaking Point",
     sub: "What stress-testing software taught me about people under load",
     body: "My job is to push systems until they fail, then report exactly where and why. Teams do the same thing to themselves without noticing, and without the report. This talk gives an audience a language for their own limits — load, capacity, the difference between a slow system and a broken one — and a way to see the failure coming.",
@@ -201,7 +218,7 @@ export const LEDGER = [
     head: "Contest record",
     items: [
       { t: "First place, Area 4 International Speech Contest", m: "District 105" },
-      { t: "Division A International Speech Contest", m: "Jordan and Palestine" },
+      { t: "Third place, Division A International Speech Contest", m: "Jordan and Palestine" },
       { t: "International Speech Contest, District 105 Annual Conference", m: "Abu Dhabi, 2026" },
       { t: "Table Topics Contest, English", m: "District 105 Annual Conference, Abu Dhabi, 2026" },
       { t: "Triple Crown Award", m: "Toastmasters International" }
@@ -222,19 +239,32 @@ export const LEDGER = [
       { t: "Leadership and mentorship workshops", m: "New Horizons Toastmasters Club" },
       { t: "Senior Performance Engineer", m: "QPros, Amman" },
       { t: "Co-founder, Dalil 180", m: "Tourism and hospitality" },
-      { t: "Marathon finisher, including Valencia", m: "Endurance running" }
+      { t: "MC, RUM International Marathon", m: "11th, 12th and 13th editions, Wadi Rum" },
+      { t: "Marathon finisher, including Valencia, and a 50 km ultra", m: "Endurance running" },
+      { t: "Dead2Red relay, Dead Sea to Aqaba", m: "Generations For Peace, 2026" }
     ]
   }
 ];
 
 export const EVENT_TYPES = [
   "Conferences", "Corporate events", "Award ceremonies", "Panel discussions",
-  "Workshops and training days", "University and student events", "Marathons and sports events",
+  "Workshops and training days", "University and student events", "Marathons, ultras and sports events",
   "Community and networking nights", "Formal ceremonies", "Online and hybrid events",
   "Podcasts and interviews", "Media appearances"
 ];
 
 export const GALLERY = [
+  { img: "rum-mc-keffiyeh",   w: 3504, h: 1682, tags: ["events", "endurance"],     alt: "Fuad Abu Safi smiling into the microphone while hosting the RUM International Marathon in Wadi Rum" },
+  { img: "rum-mc-yellow",     w: 4000, h: 4680, tags: ["events", "endurance"],     alt: "Fuad Abu Safi briefing runners through a microphone at the RUM International Marathon" },
+  { img: "rum-fist",          w: 3504, h: 1682, tags: ["events", "endurance"],     alt: "Fuad Abu Safi celebrating with runners in the RUM International Marathon race village" },
+  { img: "d2r-night",         w: 4000, h: 5100, tags: ["endurance"],               alt: "Fuad Abu Safi in a relay vest at night during the Dead2Red relay" },
+  { img: "rum-mc-orange",     w: 4000, h: 4680, tags: ["events", "endurance"],     alt: "Fuad Abu Safi on the microphone in the Wadi Rum race village" },
+  { img: "d2r-finish",        w: 5025, h: 3231, tags: ["endurance"],               alt: "The Dead2Red relay team crossing the finish arch in Aqaba" },
+  { img: "rum-night-mic",     w: 4000, h: 4680, tags: ["events", "endurance"],     alt: "Fuad Abu Safi hosting the night start of the RUM International Marathon" },
+  { img: "rum-runners",       w: 3504, h: 1682, tags: ["events", "endurance"],     alt: "Runners celebrating at Jabal Rum Camp after the RUM International Marathon" },
+  { img: "rum-interview",     w: 4160, h: 4867, tags: ["events"],                  alt: "Fuad Abu Safi speaking to the press at the RUM International Marathon" },
+  { img: "rum-portrait",      w: 2336, h: 2733, tags: ["portraits", "endurance"],  alt: "Portrait of Fuad Abu Safi laughing in a Bedouin tent in Wadi Rum" },
+  { img: "rum-group",         w: 8192, h: 3934, tags: ["events", "endurance"],     alt: "Runners and organisers of the 13th RUM International Marathon with their trophies" },
   { img: "hero-stage",        w: 3700, h: 2519, tags: ["speaking"],                alt: "Fuad Abu Safi addressing an audience from a darkened stage" },
   { img: "contest-dtac",      w: 4000, h: 6000, tags: ["speaking", "toastmasters"], alt: "Fuad Abu Safi on stage as contestant number four at the District 105 Annual Conference" },
   { img: "speaking-gesture",  w: 3227, h: 2572, tags: ["speaking"],                alt: "Fuad Abu Safi mid-speech, gesturing to make a point" },
@@ -250,11 +280,30 @@ export const GALLERY = [
   { img: "portrait-headshot", w: 3232, h: 4525, tags: ["portraits"],               alt: "Formal headshot of Fuad Abu Safi" }
 ];
 
+/* ---------- ENDURANCE ---------------------------------------------------
+   The RUM International Marathon section. Update NEXT_RACE each year.
+-------------------------------------------------------------------------- */
+export const RUM = {
+  url: "https://maasafatmarathon.com",
+  nextRace: {
+    name: "14th RUM International Marathon",
+    dates: "29–30 October 2027",
+    detail: "Day one: 100 km from Petra to Wadi Rum. Day two: 21 km, 10 km and a 5 km walk."
+  }
+};
+
+export const ENDURANCE = [
+  { value: "RUM 11–13", label: "MC of the RUM International Marathon in Wadi Rum, three editions running" },
+  { value: "50 km", label: "Ultramarathon finisher, the race I was told I was not ready for" },
+  { value: "Valencia", label: "Marathon finisher. The race behind the speech Say It Wisely" },
+  { value: "Dead2Red", label: "Relay from the Dead Sea to Aqaba, 2026" }
+];
+
 export const FILTERS = [
   { key: "all", label: "Everything" },
   { key: "speaking", label: "On stage" },
   { key: "events", label: "Events and panels" },
   { key: "toastmasters", label: "Toastmasters" },
-  { key: "endurance", label: "Endurance" },
+  { key: "endurance", label: "Endurance and RUM" },
   { key: "portraits", label: "Portraits" }
 ];

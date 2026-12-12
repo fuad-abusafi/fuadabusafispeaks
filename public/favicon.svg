@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fuad Abu Safi">
-  <rect width="64" height="64" rx="8" fill="#12100D"/>
-  <rect x="15" y="14" width="9" height="36" fill="#B08D57"/>
-  <rect x="24" y="14" width="24" height="9" fill="#B08D57"/>
-  <rect x="24" y="28" width="17" height="8" fill="#B08D57"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Fuad Abu Safi mark"><rect width="150" height="150" fill="#12100D"/><rect x="30" y="30" width="20" height="90" fill="#F1EDE5"/><rect x="50" y="30" width="70" height="20" fill="#F1EDE5"/><rect x="50" y="65" width="42.5" height="20" fill="#F1EDE5"/><rect x="100" y="100" width="20" height="20" fill="#CFAE7C"/></svg>

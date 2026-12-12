@@ -2,6 +2,7 @@ import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Services from "@/components/Services";
 import Watch from "@/components/Watch";
+import Endurance from "@/components/Endurance";
 import Topics from "@/components/Topics";
 import Story from "@/components/Story";
 import { Ledger, Events, Quotes } from "@/components/Record";
@@ -18,6 +19,7 @@ export default function Page() {
         <Hero />
         <Services />
         <Watch />
+        <Endurance />
         <Topics />
         <Story />
         <Ledger />

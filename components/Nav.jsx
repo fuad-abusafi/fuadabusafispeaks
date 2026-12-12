@@ -1,9 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
+import Mark from "@/components/Mark";
+import { SOCIAL } from "@/content/site";
 
 const LINKS = [
-  ["#work", "What I do"], ["#watch", "Watch"], ["#topics", "Topics"],
-  ["#story", "Story"], ["#gallery", "Gallery"]
+  ["#work", "What I do"], ["#watch", "Watch"], ["#endurance", "Endurance"],
+  ["#topics", "Talks"], ["#gallery", "Gallery"]
 ];
 
 export default function Nav() {
@@ -26,13 +28,17 @@ export default function Nav() {
     <header className={`nav${stuck ? " nav--stuck" : ""}${open ? " nav--open" : ""}`}>
       <div className="nav__in">
         <a className="nav__mark" href="#top" onClick={() => setOpen(false)}>
-          <span className="nav__name">Fuad Abu Safi</span>
-          <span className="nav__role">MC. Facilitator. Speaker.</span>
+          <Mark size={34} />
+          <span>
+            <span className="nav__name">Fuad Abu Safi</span>
+            <span className="nav__role">KEYNOTE SPEAKER · MC · FACILITATOR</span>
+          </span>
         </a>
         <nav className="nav__links" id="navlinks" aria-label="Primary">
           {LINKS.map(([h, l]) => (
             <a key={h} href={h} onClick={() => setOpen(false)}>{l}</a>
           ))}
+          <a href={SOCIAL.instagram} target="_blank" rel="noopener" onClick={() => setOpen(false)}>Instagram</a>
           <a className="nav__cta" href="#book" onClick={() => setOpen(false)}>Book Fuad</a>
         </nav>
         <button

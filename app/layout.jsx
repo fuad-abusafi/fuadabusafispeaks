@@ -22,11 +22,11 @@ const newsreader = localFont({
   fallback: ["Georgia", "Times New Roman", "serif"]
 });
 
-const TITLE = "Fuad Abu Safi — MC, Facilitator and Speaker in Amman, Jordan";
+const TITLE = "Fuad Abu Safi — Keynote Speaker, MC and Facilitator in Amman, Jordan";
 const DESC =
-  "Fuad Abu Safi is an MC, facilitator and speaker based in Amman, Jordan. Contest-tested speaking, " +
-  "panel moderation and workshop facilitation in English and Arabic, for conferences, corporate events " +
-  "and university programmes across Jordan and the region.";
+  "Fuad Abu Safi is a keynote speaker, MC and facilitator based in Amman, Jordan, and the MC of the " +
+  "RUM International Marathon in Wadi Rum. Contest-tested speaking, event hosting and workshop " +
+  "facilitation in English and Arabic, for conferences, corporate, sports and university events.";
 
 export const metadata = {
   metadataBase: new URL(SITE.url),
@@ -51,13 +51,16 @@ export const metadata = {
     "Jordan facilitator",
     "Jordan public speaker",
     "Amman conference host",
-    "Arabic English MC Middle East"
+    "Arabic English MC Middle East",
+    "RUM International Marathon MC",
+    "Wadi Rum marathon",
+    "endurance athlete speaker Jordan"
   ],
   alternates: { canonical: "/" },
   openGraph: {
     type: "profile",
     siteName: "Fuad Abu Safi Speaks",
-    title: "Fuad Abu Safi — MC, Facilitator and Speaker",
+    title: "Fuad Abu Safi — Keynote Speaker, MC and Facilitator",
     description:
       "I keep a room together, so the people in it leave having said something worth saying. " +
       "Booking conferences, corporate events and workshops across Jordan and the region.",
@@ -67,18 +70,18 @@ export const metadata = {
     lastName: "Abu Safi",
     images: [
       {
-        url: "/images/hero-stage-1200.webp",
+        url: "/images/rum-mc-keffiyeh-1200.webp",
         width: 1200,
-        height: 817,
-        alt: "Fuad Abu Safi speaking on a darkened stage"
+        height: 576,
+        alt: "Fuad Abu Safi hosting the RUM International Marathon in Wadi Rum"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fuad Abu Safi — MC, Facilitator and Speaker",
-    description: "MC, facilitator and speaker based in Amman, Jordan. Available in English and Arabic.",
-    images: ["/images/hero-stage-1200.webp"]
+    title: "Fuad Abu Safi — Keynote Speaker, MC and Facilitator",
+    description: "Keynote speaker, MC and facilitator based in Amman, Jordan. English and Arabic.",
+    images: ["/images/rum-mc-keffiyeh-1200.webp"]
   },
   robots: {
     index: true,
@@ -111,12 +114,15 @@ function jsonLd() {
     familyName: "Abu Safi",
     url: `${SITE.url}/`,
     image: `${SITE.url}/images/portrait-studio-1200.webp`,
-    jobTitle: ["Master of Ceremonies", "Facilitator", "Public Speaker"],
+    jobTitle: ["Keynote Speaker", "Master of Ceremonies", "Facilitator"],
+    email: `mailto:${SITE.email}`,
+    telephone: SITE.phone,
     description:
-      "MC, facilitator and public speaker based in Amman, Jordan. President of New Horizons " +
-      "Toastmasters Club and a contest speaker in Toastmasters District 105.",
+      "Keynote speaker, MC and facilitator based in Amman, Jordan. MC of the RUM International " +
+      "Marathon, endurance runner, President of New Horizons Toastmasters Club and a contest " +
+      "speaker in Toastmasters District 105.",
     knowsLanguage: ["en", "ar"],
-    knowsAbout: TOPICS.map((t) => t.title),
+    knowsAbout: [...TOPICS.map((t) => t.title), "Event hosting", "Endurance running"],
     address: { "@type": "PostalAddress", addressLocality: "Amman", addressCountry: "JO" },
     worksFor: { "@type": "Organization", name: "QPros" },
     memberOf: { "@type": "Organization", name: "Toastmasters International" },
@@ -128,8 +134,9 @@ function jsonLd() {
     "@id": `${SITE.url}/#service`,
     name: "Fuad Abu Safi Speaks",
     url: `${SITE.url}/`,
-    image: `${SITE.url}/images/hero-stage-1200.webp`,
+    image: `${SITE.url}/images/rum-mc-keffiyeh-1200.webp`,
     email: SITE.email,
+    telephone: SITE.phone,
     provider: { "@id": `${SITE.url}/#fuad` },
     areaServed: [
       { "@type": "Country", name: "Jordan" },

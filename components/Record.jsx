@@ -50,11 +50,11 @@ export function Events() {
         </div>
         <figure className="events__fig">
           <img
-            src="/images/dtac-backdrop-1200.webp"
-            srcSet="/images/dtac-backdrop-700.webp 700w, /images/dtac-backdrop-1200.webp 1200w"
-            sizes="(max-width: 900px) 100vw, 42vw" width={6000} height={4000}
+            src="/images/rum-mc-orange-1200.webp"
+            srcSet="/images/rum-mc-orange-700.webp 700w, /images/rum-mc-orange-1200.webp 1200w"
+            sizes="(max-width: 900px) 100vw, 36vw" width={4000} height={4680}
             loading="lazy" decoding="async"
-            alt="Fuad Abu Safi at the District Toastmasters Annual Conference 2026 backdrop in Abu Dhabi"
+            alt="Fuad Abu Safi on the microphone in the RUM International Marathon race village, Wadi Rum"
           />
         </figure>
       </div>

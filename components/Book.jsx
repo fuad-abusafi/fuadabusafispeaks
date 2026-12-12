@@ -1,11 +1,11 @@
 "use client";
 import { useRef, useState } from "react";
-import { SITE } from "@/content/site";
+import { SITE, SOCIAL } from "@/content/site";
 
 const SERVICE_OPTS = ["MC or event host", "Keynote speaker", "Workshop facilitator",
   "Panel moderator", "Podcast or interview", "Media appearance", "Not sure yet"];
 const TYPE_OPTS = ["Conference", "Corporate event", "Award ceremony", "University event",
-  "Sports or running event", "Community event", "Online or hybrid event", "Other"];
+  "Marathon, race or sports event", "Community event", "Online or hybrid event", "Other"];
 const SIZE_OPTS = ["Under 50", "50 to 150", "150 to 500", "Over 500"];
 
 export default function Book() {
@@ -47,10 +47,11 @@ export default function Book() {
   const inv = n => (bad.includes(n) ? "true" : undefined);
 
   return (
-    <section className="sec sec--navy" id="book">
+    <section className="sec sec--ink" id="book">
       <div className="wrap book">
         <div className="book__intro">
-          <h2 className="h2 h2--light">Book Fuad</h2>
+          <p className="eyebrow eyebrow--light">Book or contact</p>
+          <h2 className="h2 h2--light">Book Fuad<i className="stop" aria-hidden="true" /></h2>
           <p className="sec__lede sec__lede--light">
             Tell me about the room and I will tell you honestly whether I am the right person
             for it. I reply to every enquiry.
@@ -60,12 +61,24 @@ export default function Book() {
             <li><b>Languages</b> English and Arabic.</li>
             <li><b>Lead time</b> Two weeks is usually enough. Less, if it is a room I know.</li>
           </ul>
-          <p className="book__direct">
-            Prefer email?{" "}
-            <a href={`mailto:${SITE.email}?subject=${encodeURIComponent("Speaking enquiry")}`}>
-              Write to me directly
-            </a>.
-          </p>
+          <ul className="book__direct">
+            <li>
+              <b>Email</b>
+              <a href={`mailto:${SITE.email}?subject=${encodeURIComponent("Speaking enquiry")}`}>{SITE.email}</a>
+            </li>
+            <li>
+              <b>Phone</b>
+              <a href={SITE.phoneHref}>{SITE.phone}</a>
+            </li>
+            <li>
+              <b>WhatsApp</b>
+              <a href={SITE.whatsapp} target="_blank" rel="noopener">Message me on WhatsApp</a>
+            </li>
+            <li>
+              <b>Instagram</b>
+              <a href={SOCIAL.instagram} target="_blank" rel="noopener">{SOCIAL.instagramHandle}</a>
+            </li>
+          </ul>
         </div>
 
         <form className="book__form" ref={form} onSubmit={submit} noValidate>
@@ -116,7 +129,7 @@ export default function Book() {
               placeholder="Who is in the room, what the event is for, and what you want people to leave with." />
           </div>
           <div className="f f--wide f--submit">
-            <button className="btn btn--solid btn--big" type="submit">Let&apos;s create an experience</button>
+            <button className="btn btn--solid btn--big" type="submit">Send booking request</button>
             <p className="f__note" role="status">{note}</p>
           </div>
         </form>
