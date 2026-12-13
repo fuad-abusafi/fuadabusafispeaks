@@ -259,6 +259,8 @@ export const EVENT_TYPES = [
 
 export const GALLERY = [
   { img: "ecotrail-crowd",    w: 5184, h: 3456, tags: ["events", "endurance"],     alt: "Fuad Abu Safi, microphone raised, leading runners in a cheer at the Jordan Eco Trail Race" },
+  { img: "ecotrail-lifted",   w: 4284, h: 5712, tags: ["events", "endurance"],     alt: "Runners lifting Fuad Abu Safi, microphone in hand, under the finish arch of the Jordan Eco Trail Race" },
+  { img: "panel-stage",       w: 1980, h: 3520, tags: ["events"],                  alt: "Fuad Abu Safi speaking on a panel, his name and portrait on the screen behind him" },
   { img: "ecotrail-briefing", w: 3456, h: 5184, tags: ["events"],                  alt: "Fuad Abu Safi reading the race briefing to runners at the Jordan Eco Trail Race" },
   { img: "rum-2025-win",      w: 1920, h: 1080, tags: ["endurance"],               alt: "Fuad Abu Safi arms wide under the race clock after winning the 12th RUM International Marathon" },
   { img: "race-valencia-finisher", w: 1050, h: 1400, tags: ["endurance"],          alt: "Fuad Abu Safi with his medal at the Valencia Marathon finish" },
