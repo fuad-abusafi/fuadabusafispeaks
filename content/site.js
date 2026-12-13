@@ -258,6 +258,8 @@ export const EVENT_TYPES = [
 ];
 
 export const GALLERY = [
+  { img: "ecotrail-crowd",    w: 5184, h: 3456, tags: ["events", "endurance"],     alt: "Fuad Abu Safi, microphone raised, leading runners in a cheer at the Jordan Eco Trail Race" },
+  { img: "ecotrail-briefing", w: 3456, h: 5184, tags: ["events"],                  alt: "Fuad Abu Safi reading the race briefing to runners at the Jordan Eco Trail Race" },
   { img: "rum-2025-win",      w: 1920, h: 1080, tags: ["endurance"],               alt: "Fuad Abu Safi arms wide under the race clock after winning the 12th RUM International Marathon" },
   { img: "race-valencia-finisher", w: 1050, h: 1400, tags: ["endurance"],          alt: "Fuad Abu Safi with his medal at the Valencia Marathon finish" },
   { img: "race-alula-podium", w: 1600, h: 1066, tags: ["endurance"],               alt: "Fuad Abu Safi on the third step of the podium at the AlUla Ultra Trail" },
@@ -328,8 +330,8 @@ export const HOSTED = [
     when: "2025 and 2026 editions",
     where: "Amman, Jordan",
     body: "Stage host for a trail race held under the patronage of Princess Sumaya bint El Hassan: race briefings, live updates, finish-line celebrations and protocol for a royal guest. I have raced it too.",
-    img: "race-ecotrail", w: 1600, h: 1066,
-    alt: "Fuad Abu Safi crossing the finish of the Jordan EcoTrail Race"
+    img: "ecotrail-mc", w: 3648, h: 3430,
+    alt: "Fuad Abu Safi speaking into a microphone as host of the 5th Jordan Eco Trail Race"
   }
 ];
 
