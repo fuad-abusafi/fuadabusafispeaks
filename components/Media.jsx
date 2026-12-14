@@ -40,20 +40,24 @@ export default function Media() {
                 <h3 className="media__title">{m.title}</h3>
                 <p className="media__outlet">{m.outlet}</p>
                 <p className="media__note">{m.note}</p>
-                {m.clip && (
-                  <figure className="host__clip media__clip">
-                    <video controls preload="none" playsInline poster={m.clip.poster}
-                           width="720" height="1280" aria-label={m.clip.label}>
-                      <source src={m.clip.src} type="video/mp4" />
-                      {m.clip.captions && (
-                        <track kind="captions" src={m.clip.captions} srcLang="en" label="English" default />
-                      )}
-                    </video>
-                    <figcaption>
-                      <strong>{m.clip.label}</strong>
-                      <span>{m.clip.note}</span>
-                    </figcaption>
-                  </figure>
+                {m.clips && (
+                  <div className="media__clips">
+                    {m.clips.map(c => (
+                      <figure className="host__clip media__clip" key={c.src}>
+                        <video controls preload="none" playsInline poster={c.poster}
+                               width="720" height="1280" aria-label={c.label}>
+                          <source src={c.src} type="video/mp4" />
+                          {c.captions && (
+                            <track kind="captions" src={c.captions} srcLang="en" label="English" default />
+                          )}
+                        </video>
+                        <figcaption>
+                          <strong>{c.label}</strong>
+                          <span>{c.note}</span>
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
                 )}
                 {m.links.length > 0 && (
                   <p className="media__links">
