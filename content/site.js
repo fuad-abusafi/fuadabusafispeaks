@@ -262,6 +262,9 @@ export const GALLERY = [
   { img: "ecotrail-lifted",   w: 4284, h: 5712, tags: ["events", "endurance"],     alt: "Runners lifting Fuad Abu Safi, microphone in hand, under the finish arch of the Jordan Eco Trail Race" },
   { img: "panel-stage",       w: 1980, h: 3520, tags: ["events"],                  alt: "Fuad Abu Safi speaking on a panel, his name and portrait on the screen behind him" },
   { img: "ecotrail-briefing", w: 3456, h: 5184, tags: ["events"],                  alt: "Fuad Abu Safi reading the race briefing to runners at the Jordan Eco Trail Race" },
+  { img: "ecotrail-cheer",     w: 1080, h: 1920, tags: ["events", "endurance"], alt: "Fuad Abu Safi shouting with joy in a selfie with finishers at the Jordan Eco Trail Race" },
+  { img: "ecotrail-startline", w: 2160, h: 3840, tags: ["events", "endurance"], alt: "Runners with arms raised under the start arch of the Jordan Eco Trail Race" },
+  { img: "ecotrail-onmic",     w: 1080, h: 1920, tags: ["events"], alt: "Fuad Abu Safi on the microphone among runners at the Jordan Eco Trail Race" },
   { img: "rum-2025-win",      w: 1920, h: 1080, tags: ["endurance"],               alt: "Fuad Abu Safi arms wide under the race clock after winning the 12th RUM International Marathon" },
   { img: "race-valencia-finisher", w: 1050, h: 1400, tags: ["endurance"],          alt: "Fuad Abu Safi with his medal at the Valencia Marathon finish" },
   { img: "race-alula-podium", w: 1600, h: 1066, tags: ["endurance"],               alt: "Fuad Abu Safi on the third step of the podium at the AlUla Ultra Trail" },
@@ -333,7 +336,13 @@ export const HOSTED = [
     where: "Amman, Jordan",
     body: "Stage host for a trail race held under the patronage of Princess Sumaya bint El Hassan: race briefings, live updates, finish-line celebrations and protocol for a royal guest. I have raced it too.",
     img: "ecotrail-mc", w: 3648, h: 3430,
-    alt: "Fuad Abu Safi speaking into a microphone as host of the 5th Jordan Eco Trail Race"
+    alt: "Fuad Abu Safi speaking into a microphone as host of the 5th Jordan Eco Trail Race",
+    clip: {
+      src: "/video/ecotrail-every-finisher.mp4",
+      poster: "/video/ecotrail-every-finisher.webp",
+      label: "Why I host it: everyone who finishes is a winner",
+      note: "40 seconds, in Arabic with subtitles"
+    }
   }
 ];
 

@@ -27,6 +27,18 @@ export default function Hosted() {
                 <h3 className="host__name">{e.name}</h3>
                 <p className="host__meta">{e.when} · {e.where}</p>
                 <p className="host__body">{e.body}</p>
+                {e.clip && (
+                  <figure className="host__clip">
+                    <video controls preload="none" playsInline poster={e.clip.poster}
+                           width="720" height="1280" aria-label={e.clip.label}>
+                      <source src={e.clip.src} type="video/mp4" />
+                    </video>
+                    <figcaption>
+                      <strong>{e.clip.label}</strong>
+                      <span>{e.clip.note}</span>
+                    </figcaption>
+                  </figure>
+                )}
               </div>
             </article>
           ))}

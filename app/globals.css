@@ -458,6 +458,10 @@ a{color:inherit}
 .host__name{margin:.35rem 0 .2rem;font-weight:750;font-variation-settings:"wdth" 112;font-size:clamp(1.35rem,1.1rem + 1vw,2rem);line-height:1.05;letter-spacing:-.02em}
 .host__meta{margin:0 0 .8rem;font-size:.9rem;font-weight:600;color:var(--fg)}
 .host__body{margin:0;color:var(--fg-mid);max-width:52ch}
+.host__clip{margin:1.2rem 0 0;display:flex;gap:1rem;align-items:flex-end}
+.host__clip video{width:min(200px,45%);height:auto;aspect-ratio:9/16;background:var(--ink);display:block}
+.host__clip figcaption{display:flex;flex-direction:column;gap:.25rem;font-size:.92rem;color:var(--fg-mid);max-width:24ch}
+.host__clip strong{color:var(--fg);font-weight:700}
 .hosted__cta{margin:clamp(2rem,4vw,3rem) 0 0;font-size:1.02rem}
 .hosted__cta a{font-weight:700;color:var(--fg);text-decoration-color:var(--bronze);text-decoration-thickness:2px;text-underline-offset:4px}
 @media (max-width:820px){.hosted{grid-template-columns:1fr}}
