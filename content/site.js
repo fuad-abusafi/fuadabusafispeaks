@@ -350,6 +350,14 @@ export const RESULTS = [
 /* ---------- MEDIA, PODCASTS AND PANELS ----------------------------------- */
 export const MEDIA = [
   {
+    kind: "Radio interview",
+    title: "Running Beyond Limits in the Heart of Wadi Rum",
+    outlet: "Bliss 104.3, Rise & Shine with Dana Tarawneh, November 2026",
+    note: "A morning-show conversation after the 13th RUM International Marathon: the runners who came from around the world, the endurance stories from race night, and the plan for a 100 km race from Petra to Wadi Rum in 2027.",
+    youtube: "wpUXvsFUYkg",
+    links: [["Watch on YouTube", "https://youtu.be/wpUXvsFUYkg"]]
+  },
+  {
     kind: "Podcast",
     title: "From Jordan's Roads to Valencia's Finish Line",
     outlet: "Sunday Runday The Podcast, episode 34",

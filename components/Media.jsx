@@ -24,11 +24,11 @@ export default function Media() {
   return (
     <section className="sec sec--stage" id="media">
       <div className="wrap">
-        <p className="eyebrow eyebrow--light">Podcasts, panels and writing</p>
+        <p className="eyebrow eyebrow--light">Radio, podcasts, panels and writing</p>
         <h2 className="h2 h2--light">In the media<i className="stop" aria-hidden="true" /></h2>
         <p className="sec__lede sec__lede--light">
-          Long-form conversations about running, pressure and speaking, and a panel for young
-          founders.
+          Radio and podcast conversations about running, pressure and speaking, and a panel for
+          young founders.
         </p>
 
         <div className="media">
