@@ -380,6 +380,13 @@ export const MEDIA = [
     title: "Future Pathway",
     outlet: "Jordan Youth Innovation Forum (JYIF), with GAME",
     note: "Panel speaker for young entrepreneurs on market validation and data-driven decisions, representing Daleel 180. The message: don't be emotional about your idea. Listen to the market and face reality as it is.",
+    clip: {
+      src: "/video/panel-not-emotional.mp4",
+      poster: "/video/panel-not-emotional.webp",
+      captions: "/video/panel-not-emotional.en.vtt",
+      label: "One piece of advice: don't be emotional about your idea",
+      note: "42 seconds, in Arabic with English captions"
+    },
     links: []
   },
   {
