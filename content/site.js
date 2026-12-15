@@ -327,7 +327,30 @@ export const HOSTED = [
     where: "Wadi Rum, Jordan",
     body: "Two days of race programme for 500 to 1,000 runners and spectators from about 20 countries: the night start, race announcements, live bilingual interviews at the finish, sponsor recognition and the awards ceremony, all to time.",
     img: "rum-mc-yellow", w: 4000, h: 4680,
-    alt: "Fuad Abu Safi briefing runners through a microphone at the RUM International Marathon"
+    alt: "Fuad Abu Safi briefing runners through a microphone at the RUM International Marathon",
+    clips: [
+      {
+        src: "/video/rum13-start-line.mp4",
+        poster: "/video/rum13-start-line.webp",
+        captions: "/video/rum13-start-line.en.vtt",
+        label: "5:30 am at the start line",
+        note: "21 seconds, 13th edition"
+      },
+      {
+        src: "/video/rum13-keep-moving.mp4",
+        poster: "/video/rum13-keep-moving.webp",
+        captions: "/video/rum13-keep-moving.en.vtt",
+        label: "Take a sip and keep moving",
+        note: "16 seconds, at the first water station"
+      },
+      {
+        src: "/video/rum13-why-i-joined.mp4",
+        poster: "/video/rum13-why-i-joined.webp",
+        captions: "/video/rum13-why-i-joined.en.vtt",
+        label: "Why I joined",
+        note: "17 seconds, in Wadi Rum"
+      }
+    ]
   },
   {
     name: "Jordan EcoTrail Race",

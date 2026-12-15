@@ -27,6 +27,25 @@ export default function Hosted() {
                 <h3 className="host__name">{e.name}</h3>
                 <p className="host__meta">{e.when} · {e.where}</p>
                 <p className="host__body">{e.body}</p>
+                {e.clips && (
+                  <div className="host__clips">
+                    {e.clips.map(c => (
+                      <figure className="host__wclip" key={c.src}>
+                        <video controls preload="none" playsInline poster={c.poster}
+                               width="960" height="540" aria-label={c.label}>
+                          <source src={c.src} type="video/mp4" />
+                          {c.captions && (
+                            <track kind="captions" src={c.captions} srcLang="en" label="English" default />
+                          )}
+                        </video>
+                        <figcaption>
+                          <strong>{c.label}</strong>
+                          <span>{c.note}</span>
+                        </figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                )}
                 {e.clip && (
                   <figure className="host__clip">
                     <video controls preload="none" playsInline poster={e.clip.poster}
