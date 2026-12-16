@@ -364,6 +364,13 @@ export const HOSTED = [
         note: "21 seconds, 13th edition"
       },
       {
+        src: "/video/rum13-countdown.mp4",
+        poster: "/video/rum13-countdown.webp",
+        captions: "/video/rum13-countdown.en.vtt",
+        label: "Six, five, four… go!",
+        note: "20 seconds, the night start of the 84 km"
+      },
+      {
         src: "/video/rum13-keep-moving.mp4",
         poster: "/video/rum13-keep-moving.webp",
         captions: "/video/rum13-keep-moving.en.vtt",
@@ -376,6 +383,20 @@ export const HOSTED = [
         captions: "/video/rum13-why-i-joined.en.vtt",
         label: "Why I joined",
         note: "17 seconds, in Wadi Rum"
+      },
+      {
+        src: "/video/rum13-first-timer.mp4",
+        poster: "/video/rum13-first-timer.webp",
+        captions: "/video/rum13-first-timer.en.vtt",
+        label: "A first-timer at the finish",
+        note: "30 seconds, live interview"
+      },
+      {
+        src: "/video/rum13-came-for-fuad.mp4",
+        poster: "/video/rum13-came-for-fuad.webp",
+        captions: "/video/rum13-came-for-fuad.en.vtt",
+        label: "“Honestly, I came for Fuad”",
+        note: "28 seconds, with the Kuwaiti ambassador"
       }
     ]
   },
