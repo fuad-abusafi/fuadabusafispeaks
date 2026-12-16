@@ -314,7 +314,13 @@ export const GALLERY = [
   { img: "speech-wave",       w: 1600, h: 1200, tags: ["speaking", "toastmasters"], alt: "Fuad Abu Safi waving mid-speech on the red stage of the District 105 International Speech Contest" },
   { img: "tedx-backdrop",     w: 4000, h: 6000, tags: ["events", "portraits"],     alt: "Fuad Abu Safi at a TEDx event backdrop" },
   { img: "portrait-studio",   w: 4429, h: 6227, tags: ["portraits"],               alt: "Studio portrait of Fuad Abu Safi in a checked jacket" },
-  { img: "portrait-headshot", w: 3232, h: 4525, tags: ["portraits"],               alt: "Formal headshot of Fuad Abu Safi" }
+  { img: "portrait-headshot", w: 3232, h: 4525, tags: ["portraits"],               alt: "Formal headshot of Fuad Abu Safi" },
+  { img: "portrait-keffiyeh",    w: 4000, h: 6000, tags: ["portraits", "endurance"], alt: "Fuad Abu Safi in a keffiyeh cap, smiling in profile in Wadi Rum" },
+  { img: "portrait-desk",        w: 3024, h: 4032, tags: ["portraits"],              alt: "Fuad Abu Safi in a suit and glasses at his desk, chin on his hand" },
+  { img: "portrait-desert",      w: 3120, h: 4160, tags: ["portraits", "endurance"], alt: "Fuad Abu Safi standing on the sand of Wadi Rum with the desert camp behind him" },
+  { img: "portrait-grey-suit",   w: 4000, h: 6000, tags: ["portraits"],              alt: "Fuad Abu Safi smiling in a grey three-piece suit" },
+  { img: "portrait-rum-glasses", w: 4000, h: 6000, tags: ["portraits", "events"],    alt: "Fuad Abu Safi laughing in glasses and an organiser's shirt on the way to the RUM International Marathon" },
+  { img: "portrait-denim",       w: 4000, h: 6000, tags: ["portraits"],              alt: "Fuad Abu Safi in a denim shirt, hands in pockets, smiling" }
 ];
 
 /* ---------- ENDURANCE ---------------------------------------------------
