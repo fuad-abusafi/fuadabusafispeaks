@@ -25,7 +25,9 @@ export const SITE = {
   // no account). If SITE.email changes, change it here too and send one test: the
   // new inbox gets an "Activate Form" email that must be clicked once.
   // Leave it as "" and the form opens the visitor's own email app instead.
-  formEndpoint: "https://formsubmit.co/ajax/fuadspeaks1@gmail.com"
+  // 30 Dec 2026: FormSubmit gave a server error, then timed out. Off until a live test arrives.
+  // formEndpoint: "https://formsubmit.co/ajax/fuadspeaks1@gmail.com"
+  formEndpoint: ""
 };
 
 
