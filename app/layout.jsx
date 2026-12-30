@@ -1,5 +1,5 @@
 import localFont from "next/font/local";
-import { SITE, VIDEOS, SERVICES, TOPICS, SOCIAL, YOUTUBE_CHANNEL } from "@/content/site";
+import { SITE, VIDEOS, SHORTS, SERVICES, TOPICS, SOCIAL, YOUTUBE_CHANNEL } from "@/content/site";
 import "./globals.css";
 
 const archivo = localFont({
@@ -150,9 +150,9 @@ function jsonLd() {
     }))
   };
 
-  const videos = VIDEOS.map((v) => ({
+  const videos = [...VIDEOS, ...SHORTS].map((v) => ({
     "@type": "VideoObject",
-    name: `${v.title} — ${v.round}, ${v.year}`,
+    name: v.round ? `${v.title} — ${v.round}, ${v.year}` : v.title,
     description: v.note,
     uploadDate: v.published,
     thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg`],

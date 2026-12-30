@@ -53,8 +53,8 @@ canonical URL, Open Graph tag, sitemap entry and piece of structured data reads 
 
 ## Do this before you share the link
 
-Open `content/site.js` and replace `hello@fuadabusafispeaks.com` with your real address.
-Until you do, booking enquiries have nowhere to go.
+The contact email is `SITE.email` in `content/site.js` (fuadspeaks1@gmail.com). The booking form goes to
+the same inbox through `SITE.formEndpoint`. If the email changes, change both and activate the new inbox once.
 
 ---
 

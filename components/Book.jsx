@@ -8,39 +8,71 @@ const TYPE_OPTS = ["Conference", "Corporate event", "Award ceremony", "Universit
   "Marathon, race or sports event", "Community event", "Online or hybrid event", "Other"];
 const SIZE_OPTS = ["Under 50", "50 to 150", "150 to 500", "Over 500"];
 
+const LABELS = [["name", "Name"], ["organisation", "Organisation"], ["email", "Email"],
+  ["service", "Needs"], ["eventType", "Event type"], ["date", "Event date"], ["location", "Location"],
+  ["audienceSize", "Audience size"], ["message", "About the event"]];
+
 export default function Book() {
   const form = useRef(null);
   const [note, setNote] = useState("");
   const [bad, setBad] = useState([]);
+  const [busy, setBusy] = useState(false);
+  const [fallback, setFallback] = useState("");
 
-  function submit(e) {
+  async function submit(e) {
     e.preventDefault();
-    const el = form.current;
+    if (busy) return;
+    const el = form.current.elements;
+    setFallback("");
     const missing = ["name", "email", "service"].filter(n => !el[n].value.trim());
-    setBad(missing);
-    if (missing.length) {
-      setNote("Add your name, email and what you need, and I'll take it from there.");
-      el[missing[0]].focus();
+    const wrongEmail = !missing.includes("email") && !el.email.validity.valid;
+    setBad(wrongEmail ? [...missing, "email"] : missing);
+    if (missing.length || wrongEmail) {
+      setNote(missing.length
+        ? "Add your name, email and what you need, and I'll take it from there."
+        : "That email address doesn't look right. Check it, so I can reply to you.");
+      el[missing[0] || "email"].focus();
+      return;
+    }
+    if (el._honey.value) return;
+
+    const data = {};
+    const lines = [];
+    LABELS.forEach(([k, label]) => {
+      const v = el[k].value.trim();
+      if (v) { data[k === "email" || k === "name" ? k : label] = v; lines.push(`${label}: ${v}`); }
+    });
+    const subject = `Booking request: ${el.service.value}, ${el.organisation.value.trim() || el.name.value.trim()}`;
+    const mailto = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
+
+    if (!SITE.formEndpoint) {
+      location.href = mailto;
+      setNote("Opening your email app with the details filled in.");
       return;
     }
 
-    const data = new FormData(el);
-    const lines = [];
-    data.forEach((v, k) => { if (v) lines.push(`${k}: ${v}`); });
-
-    if (SITE.formEndpoint) {
-      setNote("Sending…");
-      fetch(SITE.formEndpoint, { method: "POST", body: data, headers: { Accept: "application/json" } })
-        .then(r => {
-          if (!r.ok) throw new Error();
-          el.reset();
-          setNote("Thank you — that's with me. I'll reply within two working days.");
-        })
-        .catch(() => setNote(`That didn't send. Email me directly at ${SITE.email} and I'll pick it up.`));
-    } else {
-      const subject = `Speaking enquiry — ${data.get("organisation") || data.get("name")}`;
-      location.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
-      setNote("Opening your email app with the details filled in.");
+    setBusy(true);
+    setNote("Sending…");
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), 25000);
+    try {
+      const r = await fetch(SITE.formEndpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ ...data, _subject: subject, _template: "table" }),
+        signal: stop.signal
+      });
+      const answer = await r.json();
+      // The service can answer 200 without delivering, so read its own verdict.
+      if (!r.ok || String(answer.success) !== "true") throw new Error(answer.message);
+      form.current.reset();
+      setNote("Thank you. Your request is with me, and I'll reply within two working days.");
+    } catch {
+      setNote("That didn't send, but nothing you typed is lost.");
+      setFallback(mailto);
+    } finally {
+      clearTimeout(timer);
+      setBusy(false);
     }
   }
 
@@ -129,8 +161,15 @@ export default function Book() {
               placeholder="Who is in the room, what the event is for, and what you want people to leave with." />
           </div>
           <div className="f f--wide f--submit">
-            <button className="btn btn--solid btn--big" type="submit">Send booking request</button>
-            <p className="f__note" role="status">{note}</p>
+            <div className="f__hp" aria-hidden="true">
+              <label htmlFor="f-honey">Leave this empty</label>
+              <input id="f-honey" name="_honey" type="text" tabIndex={-1} autoComplete="off" />
+            </div>
+            <button className="btn btn--solid btn--big" type="submit" disabled={busy}>Send booking request</button>
+            <p className="f__note" role="status">
+              {note}
+              {fallback && <> <a href={fallback}>Send it from your email app</a> or <a href={SITE.whatsapp} target="_blank" rel="noopener">message me on WhatsApp</a>.</>}
+            </p>
           </div>
         </form>
       </div>

@@ -21,10 +21,11 @@ export const SITE = {
   phoneHref: "tel:+962799076684",
   whatsapp: "https://wa.me/962799076684",
   location: "Amman, Jordan",
-  // Leave formEndpoint as "" and the booking form opens the visitor's email app
-  // with every field filled in. For emailed submissions, create a free form at
-  // https://formspree.io and paste the endpoint URL here.
-  formEndpoint: ""
+  // The booking form is delivered to this inbox by FormSubmit (formsubmit.co, free,
+  // no account). If SITE.email changes, change it here too and send one test: the
+  // new inbox gets an "Activate Form" email that must be clicked once.
+  // Leave it as "" and the form opens the visitor's own email app instead.
+  formEndpoint: "https://formsubmit.co/ajax/fuadspeaks1@gmail.com"
 };
 
 
@@ -35,13 +36,23 @@ export const SITE = {
 -------------------------------------------------------------------------- */
 export const VIDEOS = [
   {
+    id: "kmNeiIvQMG4",
+    title: "Speaker showreel",
+    round: "Keynotes, hosting, interviews and panels",
+    year: "2026",
+    note: "Ninety seconds from the District 105 stage in Abu Dhabi, the start line of the RUM International Marathon in Wadi Rum, and a panel on entrepreneurship.",
+    why: "Short on time? Watch this one first.",
+    published: "2026-12-30",
+    poster: "showreel-cover"
+  },
+  {
     id: "GrXt__GKwwI",
     title: "Say It Wisely",
     round: "District 105 Annual Conference, Abu Dhabi",
     year: "2026",
     note: "Representing Division A at DTAC 2026, the District 105 Annual Conference, themed Connecting Minds.",
     why: "The biggest room I have spoken in, and the speech I would want an organiser to judge me on.",
-    published: "2026-05-10",
+    published: "2026-05-28",
     poster: "contest-dtac"
   },
   {
@@ -51,7 +62,7 @@ export const VIDEOS = [
     year: "2026",
     note: "Where the speech started — the area round.",
     why: "The first outing of the material, before three months of rebuilding it.",
-    published: "2026-03-01",
+    published: "2026-05-28",
     poster: "speaking-gesture"
   },
   {
@@ -61,23 +72,24 @@ export const VIDEOS = [
     year: "2026",
     note: "The same speech at division level, tightened and re-timed.",
     why: "Watch it against the area round to see what changes between contests.",
-    published: "2026-04-01",
+    published: "2026-05-28",
     poster: "stage-walk"
   },
   {
-    // NOTE: this link had the same title as the one above. Retitle the `round`
-    // and `note` lines to say what makes it different, or delete this whole
-    // block (from the { to the }) to remove it from the site.
     id: "I8GPPTvCqBg",
-    title: "The Cost of YES",
-    round: "District 105, Division A Jordan",
+    title: "Table Topics Contest",
+    round: "District 105 Annual Conference, Abu Dhabi",
     year: "2026",
-    note: "A second recording from the division contest.",
-    why: "A different angle on the same performance.",
-    published: "2026-04-01",
+    note: "An impromptu answer to the topic “Stories connect more powerfully than facts.”",
+    why: "No script and no preparation: this is how I think on my feet.",
+    published: "2026-05-28",
     poster: "hero-stage"
   }
 ];
+
+/* The newest public Shorts. Written by site_sync.py in the YouTube Autopilot
+   folder after each publishing day — do not edit shorts.json by hand. */
+export { default as SHORTS } from "./shorts.json";
 
 export const YOUTUBE_CHANNEL = "https://www.youtube.com/@FuadAbuSafiSpeaks";
 
