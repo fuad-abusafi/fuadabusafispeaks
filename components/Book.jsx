@@ -45,7 +45,7 @@ export default function Book() {
     const subject = `Booking request: ${el.service.value}, ${el.organisation.value.trim() || el.name.value.trim()}`;
     const mailto = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
 
-    if (!SITE.formEndpoint) {
+    if (!SITE.formKey) {
       location.href = mailto;
       setNote("Opening your email app with the details filled in.");
       return;
@@ -59,7 +59,7 @@ export default function Book() {
       const r = await fetch(SITE.formEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ ...data, _subject: subject, _template: "table" }),
+        body: JSON.stringify({ access_key: SITE.formKey, subject, from_name: "fuadspeaks.com booking form", ...data }),
         signal: stop.signal
       });
       const answer = await r.json();

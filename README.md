@@ -54,7 +54,7 @@ canonical URL, Open Graph tag, sitemap entry and piece of structured data reads 
 ## Do this before you share the link
 
 The contact email is `SITE.email` in `content/site.js` (fuadspeaks1@gmail.com). The booking form goes to
-the same inbox through `SITE.formEndpoint`. If the email changes, change both and activate the new inbox once.
+the same inbox through Web3Forms (`SITE.formKey`). If the email changes, create a new key for the new inbox.
 
 ---
 

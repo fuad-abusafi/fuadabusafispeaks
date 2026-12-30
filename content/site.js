@@ -21,13 +21,12 @@ export const SITE = {
   phoneHref: "tel:+962799076684",
   whatsapp: "https://wa.me/962799076684",
   location: "Amman, Jordan",
-  // The booking form is delivered to this inbox by FormSubmit (formsubmit.co, free,
-  // no account). If SITE.email changes, change it here too and send one test: the
-  // new inbox gets an "Activate Form" email that must be clicked once.
-  // Leave it as "" and the form opens the visitor's own email app instead.
-  // 30 Dec 2026: FormSubmit gave a server error, then timed out. Off until a live test arrives.
-  // formEndpoint: "https://formsubmit.co/ajax/fuadspeaks1@gmail.com"
-  formEndpoint: ""
+  // Booking form: Web3Forms (web3forms.com, free, 250 requests a month) emails each
+  // request to the inbox the key was created for. The key is public by design.
+  // Leave formKey as "" and the form opens the visitor's own email app instead.
+  // If the email changes: create a key for the new inbox, paste it here, send one test.
+  formEndpoint: "https://api.web3forms.com/submit",
+  formKey: ""
 };
 
 
